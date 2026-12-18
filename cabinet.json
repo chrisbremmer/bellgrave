@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-bellgrave-cf4d3ae5",
+  "title": "Bellgrave",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-bellgrave-cf4d3ae5-a.gbc",
+      "sha256": "cf4d3ae5be498855d3aabf99350294a3f657aef26ab53195dbb8f039fa285a29",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Dungeon action roguelite"
+  ],
+  "description": "Swing a brass bell or stake it in the floor. Run to rake its chain across a crowd, then ring it to shatter shots. Chain kills pay five per combo step, swings pay three.",
+  "controls": [
+    "D-pad move and aim",
+    "Hold A to spin, release to sprint",
+    "B plant, B again to burst and recall",
+    "A or B choose relic",
+    "Start begin, pause or retry",
+    "Select toggles hard mode on title or results"
+  ],
+  "instructions": "Clear two waves in each of six crypts and break the Bone King.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/bellgrave",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
